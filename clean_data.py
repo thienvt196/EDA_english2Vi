@@ -3,6 +3,8 @@ def clean_dataset(input_file, output_file):
     data = []
     header = ['english', 'vietnamese_analytics'] # Mặc định nếu file không có header chuẩn
 
+
+
     try:
         with open(input_file, 'r', encoding='utf-8') as f:
             lines = f.readlines()
